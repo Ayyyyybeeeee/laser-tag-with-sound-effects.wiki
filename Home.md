@@ -45,7 +45,9 @@ Here is a photo of the simplest way to attach [DFR1173](https://www.dfrobot.com/
 
 ![Image-15](https://github.com/user-attachments/assets/92859fb6-1595-40d2-860d-9b48af3c0e74)
 
+Here is a photo of the wiring on the Crunchlabs breadboard: [Full Res Image](https://github.com/user-attachments/assets/3b3fa358-2b40-43c1-ba51-b71074b0d531)
 
+![wiring-small](https://github.com/user-attachments/assets/4ff414d1-38cf-4bec-a5a6-82c75dee381e)
 
 
 If you need any help you can contact me on the [Hack Pack Discord](https://discord.gg/hackpack)
