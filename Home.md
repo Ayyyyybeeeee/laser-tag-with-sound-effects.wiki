@@ -13,10 +13,10 @@ I used the [DFR1173](https://www.dfrobot.com/product-2862.html) sound module fro
 The sound files I used are in the ZIP file.  I also found it helpful to format the DFR1173 first using windows format command from DOS prompt.  It's really important that the bit rate does not exceed 192, and the filenames are in a numbered (two digit) sub-folder, and the filenames begin with a three digit number and the total filename length does not exceed 12 bytes.  You load the sound files using a special USB cable that comes with the DFR1173 (make sure the arrow on the cable is pointing to the 5V pin).
 
 You can choose whatever sounds you want by loading the MP3 files on to the DFR1173:
-* `E:\02\001_powr.mp3` - :battery: Proton pack startup sound from Ghostbusters [SD Card Files/00/094 protongun_powerup short.mp3](https://www.gbfans.com/shop/amplified-sound-board/)
+* `E:\02\001_powr.mp3` - :battery: startup sound [SD Card Files/00/094 protongun_powerup short.mp3](https://www.gbfans.com/shop/amplified-sound-board/)
 * `E:\02\002_blt1.mp3` - :gun: Blaster sound from [Star Wars](https://www.myinstants.com/en/instant/star-wars-blaster-42067/)
 * `E:\02\003_blt2.mp3` - :gun: [Blaster not violent](https://www.myinstants.com/en/instant/blaster-not-violent-bruh-97990/)
-* `E:\02\004_beep.mp3` - :rotating_light: Proton pack overheat sound from Ghostbusters [SD Card Files/00/045 overheat beeps 3.mp3](https://www.gbfans.com/shop/amplified-sound-board/)
+* `E:\02\004_beep.mp3` - :rotating_light: overheat sound [SD Card Files/00/045 overheat beeps 3.mp3](https://www.gbfans.com/shop/amplified-sound-board/)
 * `E:\02\005_blt3.mp3` - :gun: [TIE blaster cannon](https://www.101soundboards.com/sounds/24145051-tie-blaster-cannon) from Star Wars
 * `E:\02\006_die1.mp3` - :fire: R2D2 sound from Star Wars [15](https://www.101soundboards.com/sounds/36614-15/)
 * `E:\02\007_die2.mp3` - :fire: R2D2 sound from Star Wars [14](https://www.101soundboards.com/sounds/36613-14/)
